@@ -29,6 +29,7 @@ main {
 
 .box-1 {
   display: flex;
+  flex-direction: column;
   gap: 24px;
   align-items: flex-start;
   margin-bottom: 60px;
@@ -113,6 +114,7 @@ nav a:hover {
 header {
   font-family: Georgia, serif;
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   align-items: center;
   padding: 16px 24px;
@@ -191,6 +193,7 @@ footer {
   font-size: 1rem;
   line-height: 0.7;
   display: flex;
+  flex-direction: column;
   gap: 24px;
   padding: 16px 24px;
   color: #2b2118;
@@ -220,4 +223,12 @@ textarea {
   font-size: 1rem;
   border: 1px solid #c9d1da;
   border-radius: 4px;
+}
+
+@media (min-width: 700px) {
+  header,
+  .box-1,
+  footer {
+    flex-direction: row;
+  }
 }
