@@ -10,6 +10,7 @@
     <body>
       <header>
         <p><strong>Kafé Hörnet</strong></p>
+        <button class="menu-button" aria-expanded="false">Meny</button>
         <nav>
           <a href="index.html">Start</a>
           <a href="meny.html">Meny</a>
@@ -17,129 +18,109 @@
         </nav>
       </header>
       <main>
+        <section>
         <div class="box-meny">
-          <h1>Meny</h1>
+          <h1 id="meny">Meny</h1>
           <p>
             <em
               >Allt bakas på plats varje morgon. Säg till om du har en allergi
               så hjälper vi dig.</em>
           </p>
           </div>
+          </section>
+          <section>
           <div class="box-meny-row">
           <button class="button-alla">
-            <a.button href="">Alla</a.button>
+            <a href="#alla">Alla</a>
           </button>
           <button class="button-alla">
-            <a.button href="">Kaffe</a.button>
+            <a href="#kaffe">Kaffe</a>
           </button>
           <button class="button-alla">
-            <a.button href="">Bakat</a.button>
+            <a href="#bakat">Bakat</a>
           </button>
           <button class="button-alla">
-            <a.button href="">Lunch</a.button>
+            <a href="#lunch">Lunch</a>
           </button>
           </div>
         </div>
-        <section>
-          <div class="box-meny">
-          <h2>Kaffe</h2>
-            <article class="column">
-              <p>
-                <strong>Bryggkaffe</strong><br />Dagens bryggning från Järna
-                Rosteri. Påtår ingår. <strong>35 kr</strong>
-              </p>
-            </article>
-            <article class="column">
-              <p>
-                <strong>Espresso</strong><br />Dubbel. <strong>32 kr</strong>
-              </p>
-            </article>
-            <article class="column">
-              <p>
-                <strong>Cappuccino</strong><br />Espresso, mjölk, mjölkskum.
-                <strong>45 kr</strong>
-              </p>
-            </article>
-            <article class="column">
-              <p>
-                <strong>Latte</strong><br />Dubbel espresso och skummad mjölk.
-                <strong>49 kr</strong>
-              </p>
-            </article>
-            <article class="column">
-              <p>
-                <strong>Chai latte</strong> <span class="vegan-badge">vegansk</span><br />Kryddigt te med
-                havremjölk. <strong>49 kr</strong>
-              </p>
-            </article>
-          </div>
         </section>
         <section>
-          <div class="box-meny">
-          <h2>Bakat</h2>
-            <article class="column">
+           <div class="box-rubrik">
+          <h2 id="kaffe">Kaffe</h2>
+            </div>
+          <div class="title-row">
+    <p><strong>Bryggkaffe</strong><br />Dagens bryggning från Järna Rosteri. Påtår ingår.</p>
+    <strong class="price-row">35 kr</strong>
+    </div>
+    <div class="title-row">
+    <p><strong>Espresso</strong><br />Dubbel.</p>
+    <strong class="price-row">35 kr</strong>
+    </div>
+    <div class="title-row-last">
+  <p><strong>Cappuccino</strong><br />Espresso, mjölk, mjölkskum.</p> 
+  <strong class="price-row">45 kr</strong>
+  </div>
+  </section>
+  
+  <section>
+          <div class="box-rubrik">
+          <h2 id="bakat">Bakat</h2>
+          </div>
+            <div class="title-row">
               <p>
                 <strong>Kanelbulle</strong><br />Kardemumma i degen, pärlsocker
-                på toppen. <strong>38 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                på toppen.</p><strong class="price-row">38 kr</strong>
+              </div>
+            <div class="title-row">
               <p>
-                <strong>Kardemummabulle</strong><br />Vår mest sålda.
-                <strong>38 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                <strong>Kardemummabulle</strong><br />Vår mest sålda.</p>
+                <strong class="price-row">38 kr</strong>
+            </div>
+            <div class="title-row">
               <p>
                 <strong>Morotskaka</strong> <span class="vegan-badge">vegansk</span><br />Med frosting på
-                cashew.
-                <strong>45 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                cashew.</p>
+                <strong class="price-row">45 kr</strong>
+              </div>
+            <div class="title-row">
               <p>
-                <strong>Chokladboll</strong><br />Klassikern, rullad i kokos.
-                <strong>25 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                <strong>Chokladboll</strong><br />Klassikern, rullad i kokos.</p>
+                <strong class="price-row">25 kr</strong>
+              </div>
+            <div class="title-row-last">
               <p>
                 <strong>Surdegsmacka</strong><br />Rostad, med västerbottenost
-                och picklad rödlök. <strong>75 kr</strong>
-              </p>
-            </article>
-          </div>
+                och picklad rödlök.</p><strong class="price-row">75 kr</strong>
+              </div>
         </section>
-        <section>
-          <div class="box-meny">
-          <h2>Lunch</h2>
+  <section>
+<div class="box-rubrik">
+          <h2 id="lunch">Lunch</h2>
           <p>Serveras 11.00-14.00</p>
-            <article class="column">
+            </div>
+            <div class="title-row">
               <p>
                 <strong>Dagens soppa</strong> <span class="vegan-badge">vegansk</span><br />Byts varje dag,
-                alltid med bröd. <strong>115 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                alltid med bröd.</p><strong class="price-row">115 kr</strong>
+            </div>
+            <div class="title-row">
               <p>
                 <strong>Sallad med halloumi</strong><br />Rostade rotfrukter,
-                linser, citronvinägrett. <strong>129 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                linser, citronvinägrett.</p><strong class="price-row">129 kr</strong>
+              </div>
+            <div class="title-row">
               <p>
                 <strong>Toast Hörnet</strong><br />Skinka, ost, senapskräm.
-                Serveras med liten sallad. <strong>109 kr</strong>
-              </p>
-            </article>
-            <article class="column">
+                Serveras med liten sallad.</p><strong class="price-row">109 kr</strong>
+              </div>
+            <div class="title-row">
               <p>
-                <strong>Dagens paj</strong><br />Fråga i disken.
-                <strong>119 kr</strong>
-              </p>
-            </article>
+                <strong>Dagens paj</strong><br />Fråga i disken.</p>
+                <strong class="price-row">119 kr</strong>
+              </div>
           </div>
-        </section>
+  </section>
       </main>
       <footer>
         <div>
@@ -159,6 +140,7 @@
           <p>08-123 45 67</p>
         </div>
       </footer>
+      <script src="script.js"></script>
     </body>
   </html>
 </html>
