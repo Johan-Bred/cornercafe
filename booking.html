@@ -41,7 +41,7 @@
             <label for="date">Datum</label>
             <input type="date" id="date" required />
           </p>
-          <p class="error-message hidden" id="name-error">Välj ett datum</p>
+          <p class="error-message hidden" id="date-error">Välj ett datum</p>
           <p>
             <label for="service">Tid</label>
             <select id="service">
@@ -59,12 +59,12 @@
           <label for="count">Antal personer</label>
           <input type="number" id="count" />
         </p>
-        <p class="error-message hidden" id="count-error">Ange 1 till 8 personer.</p>
+        <p class="error-message" id="count-error">Ange 1 till 8 personer.</p>
         <p>
           <label for="message">Medelande (frivilligt)</label>
           <textarea id="message"></textarea>
         </p>
-            <button class="button">Skicka anmälan</button>
+            <button class="button">Skicka bokning</button>
         </p>
         </form>
         <p class="confirmation hidden" id="confirmation"></p>
