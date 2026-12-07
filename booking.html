@@ -1,103 +1,103 @@
 <!doctype html>
 <html lang="sv">
-  <html>
-    <head>
-      <meta charset="utf-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <title>Booking</title>
-      <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-      <header>
-        <p><strong>Kafé Hörnet</strong></p>
-        <button class="menu-button" aria-expanded="false">Meny</button>
-        <nav>
-          <a href="index.html">Start</a>
-          <a href="meny.html">Meny</a>
-          <a href="booking.html">Boka bord</a>
-        </nav>
-      </header>
-      <main>
-        <section>
-          <div class="box-1">
-            <div class="box">
-        <h1>Boka bord</h1>
-        <p>
-          Fyll i formuläret så bekräftar vi via e-post inom en timme under
-          öppettid. Sällskap över 8 personer: ring oss.
-        </p>
-        <form id="booking-form" novalidate>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p><strong>Kafé Hörnet</strong></p>
+      <button class="menu-button" aria-expanded="false">Meny</button>
+      <nav>
+        <a href="index.html">Start</a>
+        <a href="meny.html">Meny</a>
+        <a href="booking.html">Boka bord</a>
+      </nav>
+    </header>
+    <main>
+      <div class="box-1">
+        <div class="box">
+          <h1>Boka bord</h1>
           <p>
-            <label for="name">Namn</label>
-            <input type="name" id="name" required />
+            Fyll i formuläret så bekräftar vi via e-post inom en timme under
+            öppettid. Sällskap över 8 personer: ring oss.
           </p>
-          <p class="error-message hidden" id="name-error">Skriv ditt namn</p>
-          <p>
-            <label for="email">E-post</label>
-            <input type="email" id="email" required />
-          </p>
-          <p class="error-message hidden" id="email-error">Fyll i en giltig e-postadress.</p>
-          <p>
-            <label for="date">Datum</label>
-            <input type="date" id="date" required />
-          </p>
-          <p class="error-message hidden" id="date-error">Välj ett datum</p>
-          <p>
-            <label for="service">Tid</label>
-            <select id="service">
-              <option>09.00</option>
-              <option>10.00</option>
-              <option>11.00</option>
-              <option>12.00</option>
-              <option>13.00</option>
-              <option>14.00</option>
-              <option>15.00</option>
-              <option>16.00</option>
-            </select>
-          </p>
-        <p>
-          <label for="count">Antal personer</label>
-          <input type="number" id="count" />
-        </p>
-        <p class="error-message" id="count-error">Ange 1 till 8 personer.</p>
-        <p>
-          <label for="message">Medelande (frivilligt)</label>
-          <textarea id="message"></textarea>
-        </p>
+          <form id="booking-form" novalidate>
+            <p>
+              <label for="name">Namn</label>
+              <input type="text" id="name" required />
+            </p>
+            <p class="error-message hidden" id="name-error">Skriv ditt namn</p>
+            <p>
+              <label for="email">E-post</label>
+              <input type="email" id="email" required />
+            </p>
+            <p class="error-message hidden" id="email-error">
+              Fyll i en giltig e-postadress.
+            </p>
+            <p>
+              <label for="date">Datum</label>
+              <input type="date" id="date" required />
+            </p>
+            <p class="error-message hidden" id="date-error">Välj ett datum</p>
+            <p>
+              <label for="service">Tid</label>
+              <select id="service">
+                <option>09.00</option>
+                <option>10.00</option>
+                <option>11.00</option>
+                <option>12.00</option>
+                <option>13.00</option>
+                <option>14.00</option>
+                <option>15.00</option>
+                <option>16.00</option>
+              </select>
+            </p>
+            <p>
+              <label for="count">Antal personer</label>
+              <input type="number" id="count" />
+            </p>
+            <p class="error-message hidden" id="count-error">
+              Ange 1 till 8 personer.
+            </p>
+            <p>
+              <label for="message">Medelande (frivilligt)</label>
+              <textarea id="message"></textarea>
+            </p>
             <button class="button">Skicka bokning</button>
-        </p>
-        </form>
-        <p class="confirmation hidden" id="confirmation"></p>
+          </form>
+          <p class="confirmation hidden" id="confirmation"></p>
         </div>
-         <section class="beigebox-booking">
+        <div class="beigebox-booking">
           <h2>Bra att veta</h2>
           <ul>
             <li>Bordet hålls i 15 minuter efter bokad tid.</li>
             <li>Vi har barnstolar och plats för barnvagn.</li>
             <li>Hundar är välkomna på uteserveringen.</li>
           </ul>
-          </div>
-        </section>
-      </main>
-      <footer>
-        <div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
         <h3>Hitta hit</h3>
         <p>Hörngatan 12, 11865 Stockholm</p>
         <p>Två minuter från Mariatorgets tunnelbana</p>
         <p>© Kafé Hörnet 2026</p>
-        </div>
-        <div>
+      </div>
+      <div>
         <h3>Öppettider</h3>
         <p>Måndag-fredag 08.00-17.00</p>
         <p>Lördag-söndag 10.00-15.00</p>
-        </div>
-        <div>
+      </div>
+      <div>
         <h3>Kontakt</h3>
         <p><a>hej@kafehornet.example</a></p>
         <p>08-123 45 67</p>
-        </div>
-      </footer>
-      <script src="script.js"></script>
-    </body>
-  </html>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>
